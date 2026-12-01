@@ -1,0 +1,8 @@
+{
+  "path": "device/qcom/vendor-common",
+  "repository": "cloyuri_android_device_qcom_vendor-common",
+  "source_revision": "bb6ddd333e3fef72d70fa1859836c7e63cc48cc5",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
